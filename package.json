@@ -2,7 +2,7 @@
   "name": "water-borehole-site",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://xenobyte012.github.io/kaytees-top-electrician-sitee",
+  "homepage": "https://xenobyte012.github.io/water-borehole-site",
   "type": "module",
   "scripts": {
     "dev": "vite",
